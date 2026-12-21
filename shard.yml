@@ -1,0 +1,10 @@
+name: ara3609
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Topographic Maps Field Practice Coach — plans a gentle field-practice routine for topo sheets: sessions, waypoints, review time and a 4-week goal (ARA 3609, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3609:
+    main: src/main.cr
